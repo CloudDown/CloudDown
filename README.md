@@ -4,8 +4,6 @@ I build Linux desktop tools, CLIs, and AI tooling — mostly Rust and Python. I 
 
 Open to internships from 2027, and to open-source work.
 
-Portfolio: https://clouddown.github.io/portfolio/
-
 ## Projects
 
 - **[Inkarchy](https://github.com/CloudDown/inkarchy)** — Native stylus note-taking app for Omarchy/Hyprland, local-only notes, PDF annotation. Rust + egui. (v0.5.0)
